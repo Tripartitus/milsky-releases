@@ -8,7 +8,7 @@ Every aircraft that comes inside the area is saved in a logbook on the phone, wi
 
 ## Current version
 
-**1.9** — Android 8.0 (API 26) and newer.
+**1.10** — Android 8.0 (API 26) and newer.
 
 ## Permissions
 
@@ -18,7 +18,7 @@ Every aircraft that comes inside the area is saved in a logbook on the phone, wi
 
 ## Install the APK
 
-1. Open the **Releases** page of this repository and download `MilSky-1.9.apk`.
+1. Open the **Releases** page of this repository and download `MilSky-1.10.apk`.
 2. Open the file. If Android asks, allow your browser or file manager to install apps from this source.
 3. Tap **Install**, then open MilSky and allow location and notification permissions.
 
